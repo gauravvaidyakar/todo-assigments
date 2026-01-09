@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1>BMI calculator</h1>
+  <br><br>
+  
+  <input id="weight" type="number" placeholder="enter your weight in kgs">
+  <br><br>
+  <input id="height" type="number" placeholder="enter your height in meters">
+  <br><br>
+  <hr> <hr>
+
+  <button onclick="calculatebmi()">calculatebmi</button>
+
+  <h3 id="result"></h3>
+
+</body>
+<script>
+function calculatebmi(){
+  let weight = document.getElementById("weight").value
+  let height = document.getElementById("weight").value
+
+  let bmi = weight / (height * height)
+  let massage = "";
+
+  if(bmi <= 18.4){
+    massage = "UnderWeight"
+  }else if(bmi >= 18.5 && bmi <= 24.9){
+    massage = "Normal Weight"
+  }else if(bmi >= 25 && bmi <= 29.9){
+    massage = "Overweight"
+  }else{
+    massage = "Obese"
+  }
+
+  document.getElementById("result").innerText = "bmi value is" + bmi +" "+massage
+
+}
+
+</script>
+
+</html>

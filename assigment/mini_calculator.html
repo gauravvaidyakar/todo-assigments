@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mini calculator</title>
+</head>
+<body>
+    <input id="first" type="number" placeholder="enter first charactor">
+    <br><br>
+    <input id="second" type="number" placeholder="enter second charactor">
+    <br><br>
+    <hr><hr>
+    <button onclick="add()">add</button>
+    <button onclick="substract()">substract</button>
+    <button onclick="multply()">multiply</button>
+    <button onclick="divide()">divide</button>
+</body>
+<script>
+    function add(){
+        let a = Number(document.getElementById("first").value)
+        let b = Number(document.getElementById("second").value)
+        alert(a+b)
+    }
+    function substract(){
+        let a = Number(document.getElementById("first").value)
+        let b = Number(document.getElementById("second").value)
+        alert(a-b)
+    }
+    function multply(){
+        let a = Number(document.getElementById("first").value)
+        let b = Number(document.getElementById("second").value)
+        alert(a*b)
+    }
+    function divide(){
+        let a = Number(document.getElementById("first").value)
+        let b = Number(document.getElementById("second").value)
+        alert(a/b)
+    }
+</script>
+</html>

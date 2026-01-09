@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo-app</title>
+   <link rel="stylesheet" href="./index.css">
+  </head>
+  <body>
+    <!-- <!- Dont make any changes here --> 
+    <h1>Hospital-Doctors Records</h1>
+    
+
+    <div>
+       <!-- <! ***** We are using form here  ****  --> 
+      <form >
+        <label >Doctor Name</label><br />
+        <input id="docname" type="text" placeholder="Enter Doc name" /><br />
+        <label >Doctor Id</label><br />
+        <input id="doc" type="text" placeholder="Enter id" /><br />
+        <label >Specialization</label><br />
+        <select id="specialization">
+          <option value="">select</option>
+          <option value="Dermatologist">Dermatologist</option>
+          <option value="ENT">ENT</option>
+          <option value="Dentist">Dentist</option>
+          <option value="Gynecologist">Gynecologist</option>
+          <option value="COVID">COVID</option>
+        </select>
+        <label >Experience in years</label><br />
+        <input id="Experience" type="number" placeholder="Enter Experience in years" /><br />
+        <label >Email address</label><br />
+        <input id="Email" type="email" placeholder="Enter Email address" /><br />
+        <label >Mobile Number</label><br />
+        <input id="Mobile" type="number" placeholder="Enter Mobile Number" /><br />
+
+        
+        
+        <input type="submit" />
+      </form>
+      
+      <table>
+        <!-- Dont change order of columns -->
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Doctor Id</th>
+            <th>Specialization</th>
+            <th>Experience in years</th>
+            <th>Email address</th>
+            <th>Mobile Number</th>
+            <th>Role</th>
+            <th>Delete</th>
+          </tr>
+        </thead>
+        <tbody>
+        <!-- Append your output to tbody -->
+        </tbody>
+      </table>
+    </div>
+  </body>
+</html>
+
+<script src="./index.js"></script>
